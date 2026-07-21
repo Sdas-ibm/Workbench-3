@@ -1,0 +1,20 @@
+{
+  "name": "sdas-ibm-workbench-3",
+  "version": "1.0.0",
+  "description": "Sdas-ibm-Workbench-3",
+  "repositoryLayout": {
+    "formatVersion": 5,
+    "format": "json",
+    "objectStorage": "plain",
+    "metaInformation": ".gctsmetadata/",
+    "tableContent": "true",
+    "readableSource": "false",
+    "keepClient": "false"
+  },
+  "configurations": [
+    {
+      "key": "VCS_AUTOMATIC_PULL",
+      "value": "false"
+    }
+  ]
+}
