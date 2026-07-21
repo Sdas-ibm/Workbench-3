@@ -15,6 +15,10 @@
     {
       "key": "VCS_AUTOMATIC_PULL",
       "value": "false"
+    },
+    {
+      "key": "VCS_AUTOMATIC_PUSH",
+      "value": "false"
     }
   ]
 }
