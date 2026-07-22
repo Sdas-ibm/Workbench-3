@@ -5,4 +5,5 @@
 *&---------------------------------------------------------------------*
 REPORT ztest1_gcts_zgtz.
 
-WRITE: /'Test gCTS'.
+WRITE: /'Test gCTS',
+       / 'This is another test on branch Hotfix'.
